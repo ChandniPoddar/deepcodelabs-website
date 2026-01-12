@@ -1,0 +1,270 @@
+:root {
+  --primary: #4f46e5;
+  --primary-soft: rgba(79, 70, 229, 0.12);
+  --text-dark: #0f172a;
+  --text-muted: #475569;
+  --bg-light: #f9fafb;
+  --card-bg: #ffffff;
+}
+
+/* ================= SECTION ================= */
+.contact {
+  padding: 120px 0;
+  background: linear-gradient(180deg, var(--bg-light), #eef2ff);
+}
+
+/* ================= CONTAINER ================= */
+.contact-container {
+  max-width: 1280px;
+  margin: auto;
+  padding: 0 64px;
+}
+
+/* ================= HEADER ================= */
+.contact-header {
+  max-width: 720px;
+  margin-bottom: 72px;
+}
+
+.contact-pill {
+  display: inline-block;
+  padding: 8px 18px;
+  background: var(--primary-soft);
+  color: var(--primary);
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.contact-header h2 {
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 18px;
+}
+
+.contact-header h2 span {
+  color: var(--primary);
+}
+
+.contact-header p {
+  font-size: 16px;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+/* ================= CONTENT ================= */
+.contact-content {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+}
+
+/* ================= INFO ================= */
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.info-card {
+  background: var(--card-bg);
+  padding: 22px 26px;
+  border-radius: 18px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.06);
+}
+
+.info-card h4 {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.info-card p {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+/* ================= NOTE ================= */
+.info-note {
+  padding: 26px;
+  border-radius: 22px;
+  background: linear-gradient(135deg, var(--primary-soft), #eef2ff);
+}
+
+.info-note h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.info-note p {
+  font-size: 14.5px;
+  color: var(--text-muted);
+}
+
+/* ================= WHATSAPP ================= */
+.whatsapp-btn {
+  margin-top: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 22px;
+  background: #22c55e;
+  color: white;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+  width: fit-content;
+  transition: transform 0.3s ease;
+}
+
+.whatsapp-btn:hover {
+  transform: scale(1.05);
+}
+
+/* ================= FORM ================= */
+.contact-form {
+  background: var(--card-bg);
+  padding: 48px;
+  border-radius: 32px;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.08);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px var(--primary-soft);
+}
+
+/* ================= BUTTON ================= */
+.send-btn {
+  width: 100%;
+  padding: 16px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: white;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.send-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 40px rgba(79, 70, 229, 0.35);
+}
+
+.send-btn:disabled {
+  opacity: 0.8;
+  cursor: not-allowed;
+}
+
+/* ================= TOAST ================= */
+.toast {
+  position: fixed;
+  top: 24px;
+  right: 24px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px;
+  border-radius: 14px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  z-index: 9999;
+  animation: slideIn 0.35s ease;
+}
+
+.toast.success {
+  background: #16a34a;
+  box-shadow: 0 20px 40px rgba(22, 163, 74, 0.4);
+}
+
+.toast.error {
+  background: #dc2626;
+  box-shadow: 0 20px 40px rgba(220, 38, 38, 0.4);
+}
+
+/* ================= LOADER ================= */
+.loader {
+  width: 18px;
+  height: 18px;
+  border: 3px solid rgba(255, 255, 255, 0.4);
+  border-top: 3px solid #fff;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin: auto;
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1024px) {
+  .contact-content {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .contact-container {
+    padding: 0 24px;
+  }
+
+  .contact-header h2 {
+    font-size: 34px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-form {
+    padding: 32px;
+  }
+}
