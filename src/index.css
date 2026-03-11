@@ -1,4 +1,8 @@
 
+:root {
+  --page-bg: linear-gradient(135deg, #f5f3ff, #fdf4ff, #ecfeff);
+}
+
 * {
   margin: 0;
   padding: 0;
@@ -7,4 +11,5 @@
 
 body {
   font-family: "Poppins", sans-serif;
+  background: var(--page-bg);
 }

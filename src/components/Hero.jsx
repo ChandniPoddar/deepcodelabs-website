@@ -15,30 +15,30 @@ const Hero = () => {
           {/* LEFT */}
           <div className="hero-text">
             <span className="hero-badge">
-              <Icon icon="mdi:rocket-launch" /> The Future of Learning
+              <Icon icon="mdi:laptop-code" /> Custom Web & App Studio
             </span>
 
             <h1 className="hero-title">
-              You are <br />
+              Websites and apps <br />
               <span className="hero-gradient-text">
-                Lighting your own Path.
+                built to scale.
               </span>
             </h1>
 
             <p className="hero-description">
-              DeepCodeLab gives you the tools to master new skills with
-              expert-led courses, real-time collaboration, and a community
-              that supports your growth.
+              Aonix VM technologies designs, builds, and launches fast, secure
+              digital products for founders and growing businesses—so you can
+              ship sooner and grow with confidence.
             </p>
 
           <div className="hero-actions">
   <a
-    href="https://api.whatsapp.com/send?phone=919815582690&text=Hi%20DeepCode%20Labs,%20I%20want%20to%20get%20started."
+    href="https://api.whatsapp.com/send?phone=919815582690&text=Hi%20Aonix%20VM%20technologies,%20I%20want%20to%20get%20started."
     target="_blank"
     rel="noopener noreferrer"
     className="btn-primary whatsapp-btn"
   >
-    Get Started Now
+    Schedule a Project Call
     <Icon icon="logos:whatsapp-icon" width="22" height="22" />
   </a>
 </div>
@@ -49,10 +49,11 @@ const Hero = () => {
               <div>
                 <Icon
                   icon="mdi:check-circle"
+                  
                   width="20"
                   height="20"
                 />
-                No credit card required
+                Production-ready builds
               </div>
               <div>
                 <Icon
@@ -60,7 +61,7 @@ const Hero = () => {
                   width="20"
                   height="20"
                 />
-                14-day free trial
+                Web, mobile, and APIs
               </div>
             </div>
           </div>
@@ -73,33 +74,33 @@ const Hero = () => {
               <div className="circle-inner">
                 <div className="circle-content">
                   <Icon
-                    icon="mdi:school"
+                    icon="mdi:cloud-outline"
                     className="emoji"
                   />
-                  <h3>Learn Anything</h3>
-                  <p>250+ Courses Available</p>
+                  <h3>Product Delivery</h3>
+                  <p>Launch-ready in weeks</p>
                 </div>
               </div>
 
               {/* Orbit cards */}
               <div className="orbit top">
-                <Icon icon="mdi:laptop-code" />
-                Coding
+                <Icon icon="mdi:web" />
+                Websites
               </div>
 
               <div className="orbit bottom">
-                <Icon icon="mdi:palette-outline" />
-                Design
+                <Icon icon="mdi:view-dashboard-outline" />
+                Dashboards
               </div>
 
               <div className="orbit left">
-                <Icon icon="mdi:chart-bar" />
-                Data
+                <Icon icon="mdi:cart-outline" />
+                E‑Commerce
               </div>
 
               <div className="orbit right">
-                <Icon icon="mdi:cellphone" />
-                Mobile
+                <Icon icon="mdi:server" />
+                APIs
               </div>
 
               {/* Diagonal badges */}
@@ -113,23 +114,25 @@ const Hero = () => {
             </div>
 
             {/* Floating stats */}
-            <div className="stat-card students">
-              <div className="stat-icon violet">
-                <Icon icon="mdi:account-group" />
+            <div className="hero-stats">
+              <div className="stat-card students">
+                <div className="stat-icon violet">
+                  <Icon icon="mdi:briefcase-outline" />
+                </div>
+                <div>
+                  <p>Projects Delivered</p>
+                  <strong>60+ shipped</strong>
+                </div>
               </div>
-              <div>
-                <p>Students</p>
-                <strong>12k Enrolled</strong>
-              </div>
-            </div>
 
-            <div className="stat-card rating">
-              <div className="stat-icon cyan">
-                <Icon icon="mdi:star-circle" />
-              </div>
-              <div>
-                <p>Rating</p>
-                <strong>4.9 Excellent</strong>
+              <div className="stat-card rating">
+                <div className="stat-icon cyan">
+                  <Icon icon="mdi:lightning-bolt-outline" />
+                </div>
+                <div>
+                  <p>Response Time</p>
+                  <strong>&lt; 24h updates</strong>
+                </div>
               </div>
             </div>
           </div>

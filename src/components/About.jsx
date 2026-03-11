@@ -14,9 +14,9 @@ export default function About() {
           </h2>
 
           <p className="about-intro">
-            <strong>DeepCode Labs</strong> is a modern software studio focused on
-            building fast, secure, and scalable web products for startups and
-            growing businesses.
+            <strong>Aonix VM technologies</strong> is a modern software studio
+            focused on building fast, secure, and scalable web products for
+            startups and growing businesses.
           </p>
 
           <p className="about-desc">

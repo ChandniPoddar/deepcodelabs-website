@@ -34,8 +34,11 @@ export default function Navbar() {
             window.scrollTo({ top: 0, behavior: "smooth" });
           }}
         >
-          <span className="logo-primary">deepCode</span>
-          <span className="logo-accent">Labs</span>
+          <img
+            src="/logo.jpeg"
+            alt="Company logo"
+            className="logo-image"
+          />
         </Link>
 
         {/* DESKTOP LINKS */}
@@ -46,6 +49,9 @@ export default function Navbar() {
         </button>
          <button onClick={() => scrollToSection("contactus_section")}>
           Contact
+        </button>
+         <button onClick={() => scrollToSection("team_section")}>
+          Team Members
         </button>
         <button onClick={() => scrollToSection("reviews_section")}>
           Customer Review

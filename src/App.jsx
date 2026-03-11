@@ -7,6 +7,7 @@ import About from "./components/About";
 import Services from "./components/Services";
 import Reviews from "./components/Reviews";
 import Contact from "./components/Contact";
+import Team from "./components/Team";
 
 function App() {
   return (
@@ -21,6 +22,7 @@ function App() {
               <About />
               <Services />
               <Contact />
+              <Team />
                <Reviews />
             </>
           }

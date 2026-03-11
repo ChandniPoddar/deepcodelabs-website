@@ -6,7 +6,7 @@ export default function Footer() {
       <div className="footer-container">
         {/* BRAND */}
         <div className="footer-brand">
-          <h3>DeepCode Labs</h3>
+          <h3>Aonix VM technologies</h3>
           <p>
             We build modern, scalable, and reliable digital products that help
             businesses grow faster and smarter.
@@ -39,14 +39,14 @@ export default function Footer() {
         {/* CONTACT */}
         <div className="footer-contact">
           <h4>Contact</h4>
-          <p>Email: <span>hello@deepcodelabs.com</span></p>
+          <p>Email: <span>aonixvmtech@gmail.com</span></p>
           <p>Location: <span>India</span></p>
         </div>
       </div>
 
       {/* BOTTOM */}
       <div className="footer-bottom">
-        <p>© {new Date().getFullYear()} DeepCode Labs. All rights reserved.</p>
+        <p>© {new Date().getFullYear()} Aonix VM technologies. All rights reserved.</p>
       </div>
     </footer>
   );

@@ -13,7 +13,7 @@ export default function Reviews() {
         <div className="reviews-grid">
           <div className="review-card">
             <p className="review-text">
-              “DeepCodeLabs completely changed how I learn coding. The courses
+              “Aonix VM technologies completely changed how I learn coding. The courses
               are clear, practical, and modern.”
             </p>
             <div className="review-user">

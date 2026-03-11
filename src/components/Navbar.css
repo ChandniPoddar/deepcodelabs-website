@@ -36,15 +36,26 @@ nav {
   font-size: 26px;
   font-weight: 900;
   text-decoration: none;
+  align-items: center;
 }
 
 .logo span:first-child {
   color: #0b3c78;
+  font-size: 21px;
 }
 
 .logo span:last-child {
   color: #2563eb;
+  font-size: 21px;
   margin-left: 2px;
+}
+
+.logo-image {
+  height: 48px;
+  width: 48px;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
 }
 
 /* DESKTOP LINKS */

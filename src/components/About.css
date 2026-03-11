@@ -10,17 +10,7 @@
 /* ===================== SECTION ===================== */
 .about {
   padding: 72px 0 96px; /* ↓ reduced top & bottom */
-  background:
-    radial-gradient(
-      circle at top right,
-      rgba(79, 70, 229, 0.08),
-      transparent 40%
-    ),
-    linear-gradient(
-      180deg,
-      #f8faff 0%,
-      var(--bg-light) 100%
-    );
+  background: var(--page-bg);
 }
 
 /* ===================== LAYOUT ===================== */
@@ -184,5 +174,17 @@
 
   .about-values {
     grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-container {
+    padding: 0 20px; /* equal left/right padding on small screens */
+  }
+}
+
+@media (max-width: 540px) {
+  .about-container {
+    padding: 0 18px; /* slight reduction but still symmetrical */
   }
 }
